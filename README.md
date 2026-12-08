@@ -51,4 +51,4 @@ fdev website update dist --key folio
 
 ## License
 
-MIT, see [LICENSE](../LICENSE).
+MIT, see [LICENSE](LICENSE).
